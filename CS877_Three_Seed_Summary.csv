@@ -1,0 +1,10 @@
+Dataset,Model,Accuracy (%) MEAN,Accuracy (%) STD,Sensitivity (%) MEAN,Sensitivity (%) STD,Specificity (%) MEAN,Specificity (%) STD,Precision (%) MEAN,Precision (%) STD,F1-score (%) MEAN,F1-score (%) STD,AUC (%) MEAN,AUC (%) STD,Training Time (seconds) MEAN,Training Time (seconds) STD
+Cleveland,AdaBoost,84.15,5.01,78.57,10.71,88.89,1.75,85.61,2.75,81.75,6.7,90.17,4.88,4.01,0.69
+Cleveland,Random Forest,83.06,6.21,77.38,13.52,87.88,3.03,84.34,3.76,80.38,8.04,91.59,3.85,0.83,0.1
+Cleveland,XGBoost,85.25,4.34,79.76,11.48,89.9,3.5,87.19,3.48,82.97,5.8,91.74,2.19,0.76,0.9
+Framingham,AdaBoost,84.87,0.14,1.03,0.9,99.91,0.16,50.0,50.0,2.02,1.75,69.6,1.0,6.11,4.06
+Framingham,Random Forest,85.1,0.18,4.65,0.78,99.54,0.21,65.32,9.36,8.67,1.36,67.25,2.37,2.7,1.64
+Framingham,XGBoost,84.87,0.07,1.29,1.61,99.86,0.24,52.38,50.17,2.47,3.05,69.61,1.18,0.61,0.56
+Statlog,AdaBoost,84.57,5.66,79.17,15.02,88.89,5.09,85.41,4.69,81.53,8.31,90.56,6.61,5.31,4.04
+Statlog,Random Forest,82.1,3.85,79.17,11.02,84.44,3.85,80.37,2.8,79.47,5.86,88.84,6.71,0.26,0.11
+Statlog,XGBoost,83.95,6.5,81.94,10.49,85.56,3.85,81.76,5.58,81.78,7.94,90.23,6.97,0.69,0.64
